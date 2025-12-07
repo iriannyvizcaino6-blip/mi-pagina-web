@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Pica Pollo Sazón La Picada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Logo del negocio" class="logo">
+    <h1>Pica Pollo Sazón La Picada</h1>
+    <p class="slogan">Crocante, fresco y con el mejor sazón</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre Nosotros</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section id="inicio" class="fondo">
+    <h2 class="contorno" style="color: white;">Bienvenidos</h2>
+    <p id="mensaje-dinamico"   style="color: rgb(250, 233, 0); font-size: 24px; font-weight: bold;" >
+        El mejor pica pollo de la comunidad...
+    </p>
+</section>
+
+<section id="sobre">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos un negocio dedicado a preparar pica pollo fresco, crujiente y con un sazón único. Trabajamos cada día para ofrecer buena comida y un servicio rápido para nuestra comunidad.</p>
+
+    <h3>Misión</h3>
+    <p>Crecer y expandirnos para abrir más sucursales y llevar nuestro sabor a más lugares.</p>
+
+    <h3>Visión</h3>
+    <p>Ser reconocidos por nuestra calidad, sabor y dedicación desde nuestros inicios humildes.</p>
+</section>
+
+<section id="horario">
+    <h2>Horario</h2>
+    <p>Lunes a Domingo — 10:00 a.m. a 9:00 p.m.</p>
+</section>
+
+<section id="galeria">
+    <h2>Galería</h2>
+    <img src="galeria 1.jpeg" alt="Imagen de galería 1">
+    <img src="galeria2.jpeg" alt="Imagen de galería 2">
+</section>
+
+<section id="menu">
+    <h2>Menú</h2>
+    <img src="menu.jpeg" alt="Menú del negocio">
+</section>
+
+<section id="catalogo">
+    <h2>Catálogo / Precios</h2>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+        </tr>
+        <tr>
+            <td>Pica Pollo Pequeño</td>
+            <td>Crocante y recién hecho</td>
+            <td>140</td>
+        </tr>
+        <tr>
+            <td>Pica Pollo Mediano</td>
+            <td>Porción con más cantidad</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>Pica Pollo Grande</td>
+            <td>Porción abundante con extra sabor</td>
+            <td>350</td>
+        </tr>
+    </table>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <img src="contacto.jpeg" alt="Contacto">
+</section>
+
+<section id="ubicacion">
+    <h2>Ubicación</h2>
+
+    <iframe
+        width="600"
+        height="450"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15141.295217882633!2d-70.11446475791651!3d18.423601486005843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea55ef0bf1d6603%3A0x4edd22bef6bc9f42!2sMadre%20Vieja%20Norte%2C%2091000%20San%20Crist%C3%B3bal!5e0!3m2!1ses-419!2sdo!4v1764719323765!5m2!1ses-419!2sdo">
+    </iframe>
+</section>
+
+
+<script>
+    const frases = [
+        "Crocante y recién hecho",
+        "El mejor sabor de la comunidad",
+        "Jugoso y preparado al momento",
+        "Pica pollo con sazón original",
+        "¡Ven y disfruta lo mejor!"
+    ];
+
+    let indice = 0;
+
+    function cambiarFrase() {
+        const texto = document.getElementById("mensaje-dinamico");
+        texto.textContent = frases[indice];
+
+        indice++;
+        if (indice >= frases.length) {
+            indice = 0;
+        }
+    }
+
+    setInterval(cambiarFrase, 2500);
+</script>
+
+</body>
+</html>
